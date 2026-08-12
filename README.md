@@ -34,3 +34,6 @@ In ICE 1 you will present the following:
 - Your deployment plan
 
 We will look at the platforms in class over the next few weeks.
+
+## Quick note
+VS 2026 sucks
